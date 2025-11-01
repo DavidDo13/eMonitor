@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Covers *.ts.net (MagicDNS) -->
+        <domain includeSubdomains="true">ts.net</domain>
+        <!-- Specific IPs (no subdomains for IPs) -->
+        <domain includeSubdomains="false">100.64.0.113</domain>
+        <domain includeSubdomains="false">192.168.40.113</domain>
+    </domain-config>
+</network-security-config>

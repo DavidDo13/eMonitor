@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="@string/title_settings"
+            app:navigationIcon="@drawable/ic_arrow_back_24" />
+
+        <!-- Voltage -->
+        <TextView
+            android:id="@+id/tvVoltLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_voltage_th"
+            android:layout_marginTop="12dp"
+            android:labelFor="@id/edtVolt" />
+
+        <EditText
+            android:id="@+id/edtVolt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:hint="@string/hint_voltage_th"
+            android:importantForAutofill="no"
+            android:autofillHints="" />
+
+        <CheckBox
+            android:id="@+id/chkEnableVolt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_enable_voltage"
+            android:layout_marginTop="6dp" />
+
+        <!-- Current -->
+        <TextView
+            android:id="@+id/tvCurrLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_current_th"
+            android:layout_marginTop="12dp"
+            android:labelFor="@id/edtCurr" />
+
+        <EditText
+            android:id="@+id/edtCurr"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:hint="@string/hint_current_th"
+            android:importantForAutofill="no"
+            android:autofillHints="" />
+
+        <CheckBox
+            android:id="@+id/chkEnableCurr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_enable_current"
+            android:layout_marginTop="6dp" />
+
+        <!-- Power restore toggles -->
+        <CheckBox
+            android:id="@+id/chkNotifyPartial"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_notify_partial"
+            android:layout_marginTop="12dp" />
+
+        <CheckBox
+            android:id="@+id/chkNotifyFull"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_notify_full" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/action_save"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>
